@@ -1,6 +1,6 @@
 iThemer has the ability to theme the MobilePhone app as well as the LockScreen Passcode screen. The following files should all go into your themes Bundles/com.apple.TelephonyUI folder.
 
-## ### BACKGROUNDS
+# BACKGROUNDS
 
 Background images for the dialer and passcode screens are based on screen size. These are the list of file names, including the devices the size works for and also the pixel size the image should be.
 
@@ -28,7 +28,7 @@ iPhone XR, 11Pro
 phoneDialerBG-896@2x.png  828px x 1792px
 passcodeDialerBG-896@2x.png  828px x 1792px
 
-### BUTTONS
+# BUTTONS
 
 The following are the button file names for each button. Each button should be 150x150 for @2x and 225x225 for @3x.
 
