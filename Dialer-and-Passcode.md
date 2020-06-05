@@ -1,6 +1,6 @@
 iThemer has the ability to theme the MobilePhone app as well as the LockScreen Passcode screen. The following files should all go into your themes Bundles/com.apple.TelephonyUI folder.
 
-### BACKGROUNDS
+## ### BACKGROUNDS
 
 Background images for the dialer and passcode screens are based on screen size. These are the list of file names, including the devices the size works for and also the pixel size the image should be.
 
