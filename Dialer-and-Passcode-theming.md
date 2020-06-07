@@ -152,3 +152,7 @@ The following are the button file names for each button. Each button should be 1
 **Send button**
 
 callButton@(2x/3x).png
+
+**Delete Button**
+
+deleteButton@(2x/3x).png
