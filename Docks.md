@@ -6,6 +6,8 @@ You can also hide the dock background if you want.
 
 # Dock Images
 
-Dock images should be in the themes Bundles/com.apple.springboard folder. Dock images should be named the following:
+Dock images should be in the themes Bundles/com.apple.springboard folder.
+
+The Name format should be:
 
 ### SBDockBG@(2x/3x).png
