@@ -34,4 +34,4 @@ FolderBackgrounds should be put into the themes Bundles/com.apple.springboard fo
 
 The name format should be:
 
-AnemFolderBackground@(2x/3x).png
+ANEMFolderBackground@(2x/3x).png
